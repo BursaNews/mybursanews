@@ -146,7 +146,7 @@ rakuten_trade:
 mplus_global:
   entity: Malacca Securities Sdn Bhd (SC licence eCMSL/A0004/2007), Participating Organisation of Bursa Malaysia
   signup_link: https://m.global.mplusonline.com/kh/status/entry/transit?lang=en-US   # generic link; replace with BursaNews tracked link once M+Global issues one
-  relationship: paid partnership (pending agreement), disclose as such
+  relationship: BursaNews may receive a fee or commission on sign-ups via our link or code
   bursanews_code: BURSA88   # key in at sign-up; RM20 Touch 'n Go reload PIN, no deposit or other condition, sent by M+ on WhatsApp
   promotions:
     - name: M+Global December Rewards
@@ -175,7 +175,7 @@ mplus_global:
     claims_used: "Malaysia's first IPO financing (The Star, 27 Feb 2025); up to 10x"
     claim_not_used: "'highest leverage in Malaysia', since a May 2026 comparison lists Moomoo IPO financing at up to 10x too"
     sources: [https://www.isaham.my/blog/cara-mohon-ipo-financing-di-mplus, https://www.thestar.com.my/business/business-news/2025/02/27/malacca-securities-launches-first-ipo-financing-platform]
-  expert_zone: In-app research from Malacca Securities in-house research team (company updates, results and IPO notes, technical calls, market wraps); live chat with real M+ staff
+  expert_zone: In-app research from Malacca Securities in-house research team (company updates, results and IPO notes, technical calls, market wraps); in-app live chat with licensed dealers
   standard_fees:
     bursa_brokerage: From 0.05% of trade value, min RM8 (official pricing page says "as low as"; third-party sources show 0.05% intraday / 0.08% other trades on cash upfront)
     us_brokerage: From 0.10%, min USD3
