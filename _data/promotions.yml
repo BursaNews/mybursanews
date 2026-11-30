@@ -143,6 +143,48 @@ rakuten_trade:
     official_source: https://www.rakutentrade.my/fees
     last_verified: 2026-10-04
 
+mplus_global:
+  entity: Malacca Securities Sdn Bhd (SC licence eCMSL/A0004/2007), Participating Organisation of Bursa Malaysia
+  signup_link: https://m.global.mplusonline.com/kh/status/entry/transit?lang=en-US   # generic link; replace with BursaNews tracked link once M+Global issues one
+  relationship: paid partnership (pending agreement), disclose as such
+  bursanews_code: BURSA88   # key in at sign-up; RM20 Touch 'n Go reload PIN, no deposit or other condition, sent by M+ on WhatsApp
+  promotions:
+    - name: M+Global December Rewards
+      status: scheduled
+      start: 2026-12-01
+      end: 2026-12-31
+      tiers:
+        - tier: 1
+          requirement: Sign up with code BURSA88 (no deposit)
+          reward: RM20 Touch 'n Go reload PIN, sent by M+ via WhatsApp
+        - tier: 2
+          requirement: Deposit RM1,000
+          reward: RM50 cashback, paid as a Touch 'n Go reload code
+        - tier: 3
+          requirement: Cumulative deposit RM5,000, held 30 days
+          reward: 1 lot Public Bank (1295) shares (replaces Alliance Bank from Headstart)
+      source: Allen / M+Global (26 Nov 2026); M+ official tier artwork, Alliance Bank relabelled to Public Bank
+    - name: M+Global Headstart
+      status: ends 2026-11-30 (replaced on site by December promo)
+      reward_share: 1 lot Alliance Bank (2488)
+      official_source: https://mplusonline.com/campaigns/headstart
+  ipo_financing:
+    tiers: "2x (min funds RM10,000, min application RM20,000); 5x (RM20,000 / RM100,000); 10x (RM50,000 / RM500,000)"
+    availability: 5x/10x subject to M+ quota per IPO, first come first served; check eligibility via in-app live chat
+    fee: 8% p.a. on financed amount x interest-bearing days + SST; nothing payable if no allotment
+    claims_used: "Malaysia's first IPO financing (The Star, 27 Feb 2025); up to 10x"
+    claim_not_used: "'highest leverage in Malaysia', since a May 2026 comparison lists Moomoo IPO financing at up to 10x too"
+    sources: [https://www.isaham.my/blog/cara-mohon-ipo-financing-di-mplus, https://www.thestar.com.my/business/business-news/2025/02/27/malacca-securities-launches-first-ipo-financing-platform]
+  expert_zone: In-app research from Malacca Securities in-house research team (company updates, results and IPO notes, technical calls, market wraps); live chat with real M+ staff
+  standard_fees:
+    bursa_brokerage: From 0.05% of trade value, min RM8 (official pricing page says "as low as"; third-party sources show 0.05% intraday / 0.08% other trades on cash upfront)
+    us_brokerage: From 0.10%, min USD3
+    hk_brokerage: From 0.10%, min HKD18
+    margin_interest_us_hk: 8% p.a.
+    not_published: FX conversion, platform, custody, deposit/withdrawal fees (ask M+Global)
+    official_source: https://mplusonline.com/pricing
+    last_verified: 2026-11-23
+
 bursanews_own_products:
   coaching_early_bird:
     status: expired
