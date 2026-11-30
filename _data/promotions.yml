@@ -163,6 +163,7 @@ mplus_global:
         - tier: 3
           requirement: Cumulative deposit RM5,000, held 30 days
           reward: 1 lot Public Bank (1295) shares (replaces Alliance Bank from Headstart)
+      stacking: Tier 1 RM20 comes with every tier. Tier 2 = RM20 + RM50 = RM70. Tier 3 = RM20 + 1 lot Public Bank, no RM50 (confirmed by Allen from M+ booth artwork, 1 Dec 2026)
       source: Allen / M+Global (26 Nov 2026); M+ official tier artwork, Alliance Bank relabelled to Public Bank
     - name: M+Global Headstart
       status: ends 2026-11-30 (replaced on site by December promo)
