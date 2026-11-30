@@ -57,6 +57,23 @@
 .pc-code{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-weight:800;letter-spacing:.08em;background:#0a1628;color:#fff;border-radius:8px;padding:.15rem .55rem;}
 .pc-copy{font:inherit;font-size:12px;font-weight:800;margin-left:.4rem;padding:.25rem .6rem;border:1px solid var(--gold);color:var(--gold);background:#fff;border-radius:6px;cursor:pointer;}
 .gd-table td,.gd-table th{vertical-align:middle;}
+
+.pc-cards tbody th{width:15%;white-space:nowrap;}
+.pc-cards td:nth-child(4){width:34%;}
+/* Mobile: codes table as stacked cards */
+@media(max-width:600px){
+.pc-cards-wrap{border:none;overflow:visible;}
+.pc-cards thead{display:none;}
+.pc-cards,.pc-cards tbody,.pc-cards tr,.pc-cards th,.pc-cards td{display:block;width:100%;}
+.pc-cards{font-size:15px;}
+.pc-cards tr{border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#fff;}
+.pc-cards tbody th{width:auto;background:var(--navy);color:#fff;font-size:16px;padding:.7rem .95rem;border-bottom:none;}
+.pc-cards tbody th a{color:#fff;}
+.pc-cards td{border-bottom:1px solid var(--border);padding:.65rem .95rem;line-height:1.55;}
+.pc-cards tr td:last-child{border-bottom:none;}
+.pc-cards td:nth-child(4){width:100%;}
+.pc-cards td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gray);margin-bottom:.2rem;}
+}
 </style>
 </head>
 <body>
@@ -79,13 +96,13 @@
   </div>
 
   <h2 id="codes">目前所有优惠码（2026年12月）</h2>
-  <div class="gd-table-wrap"><table class="gd-table">
+  <div class="gd-table-wrap pc-cards-wrap"><table class="gd-table pc-cards">
     <thead><tr><th scope="col">券商</th><th scope="col">优惠码 / 链接</th><th scope="col">奖励</th><th scope="col">条件</th><th scope="col">截止</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><a href="moomoo-sign-up-code-cn.html">Moomoo</a></th><td><span class="pc-code">BURSA88</span></td><td>标准奖励最高 RM1,500 + BURSA88 额外 RM50 至 RM100 Apple 股票</td><td>存款 RM1,000 起，维持60天</td><td>2026年12月31日</td></tr>
-      <tr><th scope="row"><a href="webull-sign-up-code-cn.html">Webull</a></th><td><a href="https://www.webull.com.my/k/BURSA88" rel="sponsored noopener" target="_blank">推荐链接</a>（不用代码）</td><td>RM300 NVIDIA 股票 + 美股365天0佣金</td><td>净存入 RM5,000，维持60天</td><td>2026年12月31日</td></tr>
-      <tr><th scope="row"><a href="rakuten-sign-up-code-cn.html">Rakuten Trade</a></th><td><span class="pc-code">BURSA88</span></td><td>第一笔马股交易佣金 RM0</td><td>新户</td><td>未注明</td></tr>
-      <tr><th scope="row"><a href="posts/mplus-global-review-malaysia-cn.html">M+Global</a></th><td><span class="pc-code">BURSA88</span></td><td>RM20 Touch 'n Go 充值PIN，通过 WhatsApp 发送。12月：RM50 现金回扣，或 1 手 Public Bank (1295)</td><td>RM20：开户即可，无需存款。RM50（加 RM20 共 RM70）：存款 RM1,000。Public Bank（加 RM20，没有 RM50）：累计存款 RM5,000，保持30天</td><td>2026年12月31日</td></tr>
+      <tr><th scope="row"><a href="moomoo-sign-up-code-cn.html">Moomoo</a></th><td data-label="优惠码 / 链接"><span class="pc-code">BURSA88</span></td><td data-label="奖励">标准奖励最高 RM1,500 + BURSA88 额外 RM50 至 RM100 Apple 股票</td><td data-label="条件">存款 RM1,000 起，维持60天</td><td data-label="截止">2026年12月31日</td></tr>
+      <tr><th scope="row"><a href="webull-sign-up-code-cn.html">Webull</a></th><td data-label="优惠码 / 链接"><a href="https://www.webull.com.my/k/BURSA88" rel="sponsored noopener" target="_blank">推荐链接</a>（不用代码）</td><td data-label="奖励">RM300 NVIDIA 股票 + 美股365天0佣金</td><td data-label="条件">净存入 RM5,000，维持60天</td><td data-label="截止">2026年12月31日</td></tr>
+      <tr><th scope="row"><a href="rakuten-sign-up-code-cn.html">Rakuten Trade</a></th><td data-label="优惠码 / 链接"><span class="pc-code">BURSA88</span></td><td data-label="奖励">第一笔马股交易佣金 RM0</td><td data-label="条件">新户</td><td data-label="截止">未注明</td></tr>
+      <tr><th scope="row"><a href="posts/mplus-global-review-malaysia-cn.html">M+Global</a></th><td data-label="优惠码 / 链接"><span class="pc-code">BURSA88</span></td><td data-label="奖励">RM20 Touch 'n Go 充值PIN，通过 WhatsApp 发送。12月：RM50 现金回扣，或 1 手 Public Bank (1295)</td><td data-label="条件">RM20：开户即可，无需存款。<br>RM50（加 RM20 共 RM70）：存款 RM1,000。<br>Public Bank（加 RM20，没有 RM50）：累计存款 RM5,000，保持30天</td><td data-label="截止">2026年12月31日</td></tr>
     </tbody></table></div>
   <p style="font-size:14px;color:var(--gray);">最后查证：2026年11月23日，均对照券商官网。</p>
 

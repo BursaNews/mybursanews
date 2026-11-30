@@ -57,6 +57,23 @@
 .pc-code{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-weight:800;letter-spacing:.08em;background:#0a1628;color:#fff;border-radius:8px;padding:.15rem .55rem;}
 .pc-copy{font:inherit;font-size:12px;font-weight:800;margin-left:.4rem;padding:.25rem .6rem;border:1px solid var(--gold);color:var(--gold);background:#fff;border-radius:6px;cursor:pointer;}
 .gd-table td,.gd-table th{vertical-align:middle;}
+
+.pc-cards tbody th{width:15%;white-space:nowrap;}
+.pc-cards td:nth-child(4){width:34%;}
+/* Mobile: codes table as stacked cards */
+@media(max-width:600px){
+.pc-cards-wrap{border:none;overflow:visible;}
+.pc-cards thead{display:none;}
+.pc-cards,.pc-cards tbody,.pc-cards tr,.pc-cards th,.pc-cards td{display:block;width:100%;}
+.pc-cards{font-size:15px;}
+.pc-cards tr{border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#fff;}
+.pc-cards tbody th{width:auto;background:var(--navy);color:#fff;font-size:16px;padding:.7rem .95rem;border-bottom:none;}
+.pc-cards tbody th a{color:#fff;}
+.pc-cards td{border-bottom:1px solid var(--border);padding:.65rem .95rem;line-height:1.55;}
+.pc-cards tr td:last-child{border-bottom:none;}
+.pc-cards td:nth-child(4){width:100%;}
+.pc-cards td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gray);margin-bottom:.2rem;}
+}
 </style>
 </head>
 <body>
@@ -79,13 +96,13 @@
   </div>
 
   <h2 id="codes">All current codes (December 2026)</h2>
-  <div class="gd-table-wrap"><table class="gd-table">
+  <div class="gd-table-wrap pc-cards-wrap"><table class="gd-table pc-cards">
     <thead><tr><th scope="col">Broker</th><th scope="col">Code / link</th><th scope="col">What you get</th><th scope="col">Condition</th><th scope="col">Ends</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><a href="moomoo-sign-up-code-en.html">Moomoo</a></th><td><span class="pc-code">BURSA88</span></td><td>Up to RM1,500 standard rewards + Apple shares worth RM50 to RM100 from BURSA88</td><td>From RM1,000 deposit, held 60 days</td><td>31 Dec 2026</td></tr>
-      <tr><th scope="row"><a href="webull-sign-up-code-en.html">Webull</a></th><td><a href="https://www.webull.com.my/k/BURSA88" rel="sponsored noopener" target="_blank">Referral link</a> (no code)</td><td>RM300 in NVIDIA shares + 0% US stock commission for 365 days</td><td>RM5,000 net deposit, held 60 days</td><td>31 Dec 2026</td></tr>
-      <tr><th scope="row"><a href="rakuten-sign-up-code-en.html">Rakuten Trade</a></th><td><span class="pc-code">BURSA88</span></td><td>RM0 brokerage on your first Bursa trade</td><td>New traders</td><td>Not stated</td></tr>
-      <tr><th scope="row"><a href="posts/mplus-global-review-malaysia-en.html">M+Global</a></th><td><span class="pc-code">BURSA88</span></td><td>RM20 Touch 'n Go reload PIN, sent on WhatsApp. December: RM50 cashback, or 1 lot of Public Bank (1295)</td><td>RM20: sign up only, no deposit. RM50 (RM70 total with the RM20): RM1,000 deposit. Public Bank (plus the RM20, no RM50): RM5,000 cumulative, held 30 days</td><td>31 Dec 2026</td></tr>
+      <tr><th scope="row"><a href="moomoo-sign-up-code-en.html">Moomoo</a></th><td data-label="Code / link"><span class="pc-code">BURSA88</span></td><td data-label="What you get">Up to RM1,500 standard rewards + Apple shares worth RM50 to RM100 from BURSA88</td><td data-label="Condition">From RM1,000 deposit, held 60 days</td><td data-label="Ends">31 Dec 2026</td></tr>
+      <tr><th scope="row"><a href="webull-sign-up-code-en.html">Webull</a></th><td data-label="Code / link"><a href="https://www.webull.com.my/k/BURSA88" rel="sponsored noopener" target="_blank">Referral link</a> (no code)</td><td data-label="What you get">RM300 in NVIDIA shares + 0% US stock commission for 365 days</td><td data-label="Condition">RM5,000 net deposit, held 60 days</td><td data-label="Ends">31 Dec 2026</td></tr>
+      <tr><th scope="row"><a href="rakuten-sign-up-code-en.html">Rakuten Trade</a></th><td data-label="Code / link"><span class="pc-code">BURSA88</span></td><td data-label="What you get">RM0 brokerage on your first Bursa trade</td><td data-label="Condition">New traders</td><td data-label="Ends">Not stated</td></tr>
+      <tr><th scope="row"><a href="posts/mplus-global-review-malaysia-en.html">M+Global</a></th><td data-label="Code / link"><span class="pc-code">BURSA88</span></td><td data-label="What you get">RM20 Touch 'n Go reload PIN, sent on WhatsApp. December: RM50 cashback, or 1 lot of Public Bank (1295)</td><td data-label="Condition">RM20: sign up only, no deposit.<br>RM50 (RM70 total with the RM20): RM1,000 deposit.<br>Public Bank (plus the RM20, no RM50): RM5,000 cumulative, held 30 days</td><td data-label="Ends">31 Dec 2026</td></tr>
     </tbody></table></div>
   <p style="font-size:14px;color:var(--gray);">Last verified: 23 November 2026, against each broker's official page.</p>
 
