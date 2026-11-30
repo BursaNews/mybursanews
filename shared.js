@@ -174,6 +174,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <h4 data-en="Learn" data-zh="学习">Learn</h4>
       <a href="${P('posts/moomoo-review-malaysia')}" data-en="Moomoo Malaysia Review" data-zh="Moomoo完整评测">Moomoo Malaysia Review</a>
       <a href="${P('posts/webull-review-malaysia')}" data-en="Webull Malaysia Review" data-zh="Webull完整评测">Webull Malaysia Review</a>
+      <a href="${P('posts/mplus-global-review-malaysia')}" data-en="M+Global Malaysia Review" data-zh="M+Global完整评测">M+Global Malaysia Review</a>
       <a href="${ROOT}posts/how-to-start-investing-malaysia-cn.html" data-en="How to Start Investing" data-zh="如何开始投资">How to Start Investing</a>
       <a href="${CDS}" data-en="How to Open a CDS Account" data-zh="CDS账户开户指南">How to Open a CDS Account</a>
       <a href="${ROOT}trading-account-malaysia-en.html" data-en="How to Open a Trading Account" data-zh="交易账户开户指南">How to Open a Trading Account</a>
@@ -202,7 +203,7 @@ document.body.insertAdjacentHTML('beforeend', `
     <p data-en="© 2026 BursaNews | 马股报报看. All rights reserved." data-zh="© 2026 马股报报看 | BursaNews. 版权所有。">© 2026 BursaNews | 马股报报看. All rights reserved.</p>
     <p>mybursanews.com</p>
   </div>
-  <p class="ft-disc" data-en="BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice. Trading involves risk. This site contains affiliate and referral links (Moomoo, Webull, Rakuten Trade). We may earn a commission if you sign up via our links or codes, at no extra cost to you." data-zh="马股报报看不是持牌财务顾问。所有内容仅供教育参考，不构成投资建议。投资涉及风险。本站含联盟及推荐链接（Moomoo、Webull、Rakuten Trade），若您通过我们的链接或优惠码注册，我们可能获得佣金，对您无额外费用。">BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice.</p>
+  <p class="ft-disc" data-en="BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice. Trading involves risk. This site contains affiliate, referral and partner links (Moomoo, Webull, Rakuten Trade, M+Global). We may earn a commission or fee if you sign up via our links or codes, at no extra cost to you." data-zh="马股报报看不是持牌财务顾问。所有内容仅供教育参考，不构成投资建议。投资涉及风险。本站含联盟、推荐及合作链接（Moomoo、Webull、Rakuten Trade、M+Global），若您通过我们的链接或优惠码注册，我们可能获得佣金或费用，对您无额外费用。">BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice.</p>
 </footer>
 <div class="wa-float">
   <div class="wa-tip" data-en="Chat on WhatsApp" data-zh="WhatsApp 联系">Chat on WhatsApp</div>
@@ -231,7 +232,7 @@ document.body.insertAdjacentHTML('beforeend', `
 (function () {
   if (window.__bnClickTracking) return;
   window.__bnClickTracking = true;
-  var BROKERS = [['moomoo', 'Moomoo'], ['webull', 'Webull'], ['rakutentrade', 'Rakuten Trade']];
+  var BROKERS = [['moomoo', 'Moomoo'], ['webull', 'Webull'], ['rakutentrade', 'Rakuten Trade'], ['mplusonline', 'M+Global']];
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a || typeof window.gtag !== 'function') return;
