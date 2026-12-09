@@ -147,7 +147,7 @@ mplus_global:
   entity: Malacca Securities Sdn Bhd (SC licence eCMSL/A0004/2007), Participating Organisation of Bursa Malaysia
   signup_link: https://m.global.mplusonline.com/kh/status/entry/transit?lang=en-US   # generic link; replace with BursaNews tracked link once M+Global issues one
   relationship: BursaNews may receive a fee or commission on sign-ups via our link or code
-  bursanews_code: BURSA88   # key in at sign-up; RM20 Touch 'n Go reload PIN, no deposit or other condition, sent by M+ on WhatsApp
+  bursanews_code: BSA88   # key in at sign-up; RM20 Touch 'n Go reload PIN, no deposit or other condition, sent by M+ on WhatsApp
   promotions:
     - name: M+Global December Rewards
       status: scheduled
@@ -155,7 +155,7 @@ mplus_global:
       end: 2026-12-31
       tiers:
         - tier: 1
-          requirement: Sign up with code BURSA88 (no deposit)
+          requirement: Sign up with code BSA88 (no deposit)
           reward: RM20 Touch 'n Go reload PIN, sent by M+ via WhatsApp
         - tier: 2
           requirement: Deposit RM1,000
