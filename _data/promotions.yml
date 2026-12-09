@@ -16,7 +16,8 @@
 # ------------------------------------------------------------------
 
 last_full_audit: 2026-10-04
-last_moomoo_update: 2026-11-09   # standard campaign re-checked, still 9 Oct to 31 Dec 2026
+last_moomoo_update: 2026-12-01   # standard campaign re-checked, still 9 Oct to 31 Dec 2026; December bonus and RM500k tier added
+last_monthly_refresh: 2026-12-01   # Moomoo, Webull, Rakuten Trade offers and fees, M+Global pricing page
 
 moomoo:
   entity: Moomoo Securities Malaysia Sdn. Bhd. (SC licence eCMSL/A0397/2024)
@@ -31,9 +32,20 @@ moomoo:
       holding_period: 60 days net deposit maintained
       tiers: Same as previous campaign (RM1,000 RM100 coupons; RM3,000 +AAPL RM100; RM10,000 +AAPL RM300; RM40,000 +AAPL RM1,000)
       max_reward: RM1,500
+      special_tier: "Net deposit RM500,000 by 2026-12-31 21:59 MYT, held 60 days: + NVIDIA shares worth RM1,500, plus a Nicol David autographed paddle for the first 100 clients (2 Million Downloads Appreciation Special Rewards)"
       account_opening_perks: 180-day commission-free card; 6% p.a. Cash Plus return valid 30 days (offer ends 2026-12-31)
+      commission_card_note: Help centre (checked 2026-12-01) says the 180-day commission-free card will be replaced by a 150-day card at a future date to be announced. Pages still say 180 days.
       official_source: https://www.moomoo.com/my/support/topic9_122
-      last_verified: 2026-10-09
+      last_verified: 2026-12-01
+    - name: moomoo December Limited-Time Bonus
+      status: active
+      start: 2026-12-01 00:00 MYT
+      end: 2026-12-31 23:59 MYT
+      eligibility: Never successfully deposited into Moomoo MY before 2026-09-01, or specially invited users; individual accounts only
+      reward: First deposit of RM100 or more in the campaign period. NVIDIA shares worth RM50 (net deposit >= RM100 held 60 days) + RM50 trading coupons (2 x RM10 valid 30 days, 3 x RM10 valid 60 days; each rebated after a buy order >= RM100)
+      stacking_with_new_customer_promotion: Not stated
+      official_source: https://www.moomoo.com/my/support/topic9_122 (section 2)
+      last_verified: 2026-12-01
       note: Help centre FAQ example still mentions a "September 23" deadline; treat as a leftover from the old page.
     - name: New Customer Promotion (standard Moomoo welcome rewards)
       status: expired
@@ -68,7 +80,7 @@ moomoo:
   bursa88_benefit:
     status: requires_manual_verification
     claimed_on_site: Extra Apple shares worth RM50 (first deposit RM1,000) and RM100 (first deposit RM10,000), 60-day hold
-    evidence: BursaNews own PDF guide (assets/moomoo-guide-bursa88.pdf). Not found on any public Moomoo page.
+    evidence: BursaNews own PDF guide (assets/moomoo-guide-bursa88.pdf). Not found on any public Moomoo page (re-checked help centre 2026-12-01).
     action: Allen to reconfirm with Moomoo partner manager, including whether it continues in the 9 Oct to 31 Dec 2026 campaign. Pages still show it.
   ipo_cds:
     detail: Moomoo help centre says a separate "CDS Account-IPO" is required for Malaysian IPO subscriptions (Accounts > More > CDS Account-IPO); usually processed in under 2 business days. Moomoo pricing lists RM0 IPO application fee.
@@ -87,7 +99,7 @@ webull:
       reward: RM300 in NVIDIA shares
       condition: Net cumulative deposit >= RM5,000, maintained 60 days
       official_source: https://www.webull.com.my/activity
-      last_verified: 2026-11-09
+      last_verified: 2026-12-01
     - name: New user welcome reward (RM300 trading vouchers)
       status: expired
       start: 2026-03-31 16:00 MYT
@@ -99,16 +111,16 @@ webull:
       last_verified: 2026-10-04
     - name: US stock commission promotion
       status: active
-      detail: 0 commission on US trading for 365 days (new-user promotion, T&Cs apply)
+      detail: 0 commission on US trading for 365 days (new-user promotion, T&Cs apply). Re-checked 2026-12-01.
       conflict_resolved: Older pages said "0% until 31 December 2026". Official page says 365 days. All pages now use 365 days.
       official_source: https://www.webull.com.my/activity
       last_verified: 2026-10-04
   standard_fees:
-    bursa: 0.05% x total trade amount, RM0 platform fee (official pricing page, MY market tab)
+    bursa: 0.05% x total trade amount, minimum RM2.50, RM0 platform fee (official pricing page, MY market tab and detailed pricing table)
     us: 0 commission, 0 platform fee (headline pricing page, asterisked)
     conflict_resolved: webull-sign-up-code.html FAQ claimed "0% commission on Malaysian stocks for new users". Not supported. Removed.
     official_source: https://www.webull.com.my/pricing
-    last_verified: 2026-10-04
+    last_verified: 2026-12-01
 
 rakuten_trade:
   entity: Rakuten Trade Sdn Bhd
@@ -122,10 +134,28 @@ rakuten_trade:
     - name: Own AAPL From Your First Trade
       status: expired
       evidence: Official campaign URL returns "Page Not Found" (checked 2026-10-04). Webull review table still referenced "Apple shares" for Rakuten; removed.
-    - name: New trader offer (RM0 brokerage on first Bursa trade + brokerage rebates)
+    - name: Brokerage Waiver on Your 1st Trade
+      status: active
+      start: 2021-06-01
+      end: 2026-12-31
+      detail: RM0 brokerage (automatic rebate) on the first Bursa trade within 30 days of account activation
+      official_source: https://www.rakutentrade.my/b/campaigns/brokerage-waiver-on-your-1st-trade
+      last_verified: 2026-12-01
+    - name: Welcome 1,000 RT Points (November Just Got Better)
+      status: active
+      end: 2026-12-31   # complete Cash Upfront account activation by this date
+      detail: 1,000 RT Points worth RM10 in brokerage rebates on activating a Cash Upfront account; points expire one month after crediting. Referral sign-ups "may be eligible for both rewards".
+      official_source: https://www.rakutentrade.my/november-just-got-better
+      last_verified: 2026-12-01
+    - name: A Big Thank You (50% off brokerage on Bursa BUY trades)
+      status: active
+      end: 2026-12-31
+      detail: 50% off brokerage on eligible matched Bursa BUY trades; not shown on BursaNews pages (not a new-trader offer)
+      official_source: https://www.rakutentrade.my/november-just-got-better
+      last_verified: 2026-12-01
+    - name: Welcome offers page headline ("up to RM30 in brokerage rebates")
       status: requires_manual_verification
-      evidence: Listed on rakutentrade.my/welcome-offers-just-for-you and /start-trading-with-rm0 on 2026-10-04. Official pages show different rebate caps (RM40 vs RM50). T&C PDF (RakuFriends Welcome Campaign, dated 28/09/2026) could not be read automatically.
-      site_wording: Described generically ("RM0 brokerage on your first Bursa trade, T&Cs apply") with no amounts or end date.
+      evidence: rakutentrade.my/welcome-offers-just-for-you (2026-12-01) says RM0 first Bursa trade and up to RM30 in brokerage rebates, but does not say how the RM30 is made up or its end date. Not used on BursaNews pages.
   standard_fees:
     bursa_brokerage:
       - range: RM0 - RM100.00
@@ -141,7 +171,7 @@ rakuten_trade:
     stamp_duty: RM1 per RM1,000 contract value, max RM1,000 (shares); max RM200 for rights, warrants, REITs
     clearing_fee: 0.03%, max RM1,000 per contract (Bursa)
     official_source: https://www.rakutentrade.my/fees
-    last_verified: 2026-10-04
+    last_verified: 2026-12-01
 
 mplus_global:
   entity: Malacca Securities Sdn Bhd (SC licence eCMSL/A0004/2007), Participating Organisation of Bursa Malaysia
@@ -184,7 +214,7 @@ mplus_global:
     margin_interest_us_hk: 8% p.a.
     not_published: FX conversion, platform, custody, deposit/withdrawal fees (ask M+Global)
     official_source: https://mplusonline.com/pricing
-    last_verified: 2026-11-23
+    last_verified: 2026-12-01
 
 bursanews_own_products:
   coaching_early_bird:
