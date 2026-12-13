@@ -175,11 +175,11 @@ document.body.insertAdjacentHTML('beforeend', `
       <a href="${P('posts/moomoo-review-malaysia')}" data-en="Moomoo Malaysia Review" data-zh="Moomoo完整评测">Moomoo Malaysia Review</a>
       <a href="${P('posts/webull-review-malaysia')}" data-en="Webull Malaysia Review" data-zh="Webull完整评测">Webull Malaysia Review</a>
       <a href="${P('posts/mplus-global-review-malaysia')}" data-en="M+Global Malaysia Review" data-zh="M+Global完整评测">M+Global Malaysia Review</a>
-      <a href="${ROOT}posts/how-to-start-investing-malaysia-cn.html" data-en="How to Start Investing" data-zh="如何开始投资">How to Start Investing</a>
+      <a href="${P('posts/how-to-start-investing-malaysia')}" data-en="How to Start Investing" data-zh="如何开始投资">How to Start Investing</a>
       <a href="${CDS}" data-en="How to Open a CDS Account" data-zh="CDS账户开户指南">How to Open a CDS Account</a>
       <a href="${ROOT}trading-account-malaysia-en.html" data-en="How to Open a Trading Account" data-zh="交易账户开户指南">How to Open a Trading Account</a>
       <a href="${P('ipo-pink-form-malaysia')}" data-en="IPO Pink Form Guide" data-zh="IPO粉红表格指南">IPO Pink Form Guide</a>
-      <a href="${ROOT}posts/rights-issue-explained-cn.html" data-en="Rights Issue Explained" data-zh="附加股详解">Rights Issue Explained</a>
+      <a href="${P('posts/rights-issue-explained')}" data-en="Rights Issue Explained" data-zh="附加股详解">Rights Issue Explained</a>
     </div>
     <div class="ft-col">
       <h4 data-en="Services" data-zh="服务">Services</h4>
