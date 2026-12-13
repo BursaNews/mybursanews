@@ -178,7 +178,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <a href="${ROOT}posts/how-to-start-investing-malaysia-cn.html" data-en="How to Start Investing" data-zh="如何开始投资">How to Start Investing</a>
       <a href="${CDS}" data-en="How to Open a CDS Account" data-zh="CDS账户开户指南">How to Open a CDS Account</a>
       <a href="${ROOT}trading-account-malaysia-en.html" data-en="How to Open a Trading Account" data-zh="交易账户开户指南">How to Open a Trading Account</a>
-      <a href="${ROOT}ipo-pink-form-malaysia-en.html" data-en="IPO Pink Form Guide" data-zh="IPO粉红表格指南">IPO Pink Form Guide</a>
+      <a href="${P('ipo-pink-form-malaysia')}" data-en="IPO Pink Form Guide" data-zh="IPO粉红表格指南">IPO Pink Form Guide</a>
       <a href="${ROOT}posts/rights-issue-explained-cn.html" data-en="Rights Issue Explained" data-zh="附加股详解">Rights Issue Explained</a>
     </div>
     <div class="ft-col">
