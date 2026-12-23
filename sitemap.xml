@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mybursanews.com/index-en.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://mybursanews.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/"/>
@@ -79,14 +79,14 @@
   </url>
   <url>
     <loc>https://mybursanews.com/insights-cn.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/insights-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/insights-cn.html"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mybursanews.com/insights-en.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/insights-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/insights-cn.html"/>
     <priority>0.8</priority>
@@ -330,7 +330,7 @@
   </url>
   <url>
     <loc>https://mybursanews.com/posts/rights-issue-explained-cn.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/posts/rights-issue-explained-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/posts/rights-issue-explained-cn.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/posts/rights-issue-explained-cn.html"/>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://mybursanews.com/posts/rights-issue-explained-en.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/posts/rights-issue-explained-en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/posts/rights-issue-explained-cn.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/posts/rights-issue-explained-cn.html"/>
@@ -469,5 +469,21 @@
     <loc>https://mybursanews.com/posts/kk-mart-ipo-pink-form-en.html</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://mybursanews.com/assets/images/kk-super-mart-store-kk-mart-ipo.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mybursanews.com/posts/genting-rights-issue-cn.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/posts/genting-rights-issue-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/posts/genting-rights-issue-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/posts/genting-rights-issue-cn.html"/>
+    <image:image><image:loc>https://mybursanews.com/assets/images/genting-rights-issue-2027-cn.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mybursanews.com/posts/genting-rights-issue-en.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/posts/genting-rights-issue-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/posts/genting-rights-issue-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/posts/genting-rights-issue-cn.html"/>
+    <image:image><image:loc>https://mybursanews.com/assets/images/genting-rights-issue-2027-en.jpg</image:loc></image:image>
   </url>
 </urlset>
