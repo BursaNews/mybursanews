@@ -486,4 +486,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mybursanews.com/posts/genting-rights-issue-cn.html"/>
     <image:image><image:loc>https://mybursanews.com/assets/images/genting-rights-issue-2027-en.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://mybursanews.com/us-stocks-malaysia-en.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/us-stocks-malaysia-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/us-stocks-malaysia-cn.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mybursanews.com/us-stocks-malaysia-cn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/us-stocks-malaysia-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/us-stocks-malaysia-cn.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mybursanews.com/bursa-trading-hours-malaysia-en.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/bursa-trading-hours-malaysia-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/bursa-trading-hours-malaysia-cn.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mybursanews.com/bursa-trading-hours-malaysia-cn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://mybursanews.com/bursa-trading-hours-malaysia-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-MY" href="https://mybursanews.com/bursa-trading-hours-malaysia-cn.html"/>
+    <priority>0.8</priority>
+  </url>
 </urlset>

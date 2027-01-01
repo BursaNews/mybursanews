@@ -35,6 +35,9 @@
 
 ## Guides
 
+- [How to Buy US Stocks in Malaysia (2027)](https://mybursanews.com/us-stocks-malaysia-en.html) (中文: https://mybursanews.com/us-stocks-malaysia-cn.html): brokers offering US stocks (Moomoo, Webull, Rakuten Trade, M+Global) and their US commissions; US market hours in Malaysia time (9:30pm to 4:00am from 14 March to 6 November 2027, 10:30pm to 5:00am otherwise); NYSE holidays 2027; tax: the US withholds 30% of dividends for Malaysians (no US-Malaysia tax treaty), no US tax on capital gains for non-residents under 183 days, US estate tax filing above USD60,000.
+- [Malaysia Stock Market Trading Hours 2027](https://mybursanews.com/bursa-trading-hours-malaysia-en.html) (中文: https://mybursanews.com/bursa-trading-hours-malaysia-cn.html): Bursa trades 9:00am to 12:30pm and 2:30pm to 5:00pm Malaysia time, Monday to Friday; pre-opening 8:30am and 2:00pm; closing auction 4:50pm then trading at last until 5:00pm.
+
 - [IPO Pink Form Malaysia: What You Need to Know](https://mybursanews.com/ipo-pink-form-malaysia-en.html) (中文: https://mybursanews.com/ipo-pink-form-malaysia-cn.html): staff / employee IPO allocation (Pink Application Form), the own-name CDS account requirement, and a step-by-step checklist.
 - [How to Open a CDS Account in Malaysia](https://mybursanews.com/cds-account-malaysia-en.html): what a CDS account holds, who can open one, online opening, direct vs nominee, fees, IPO applications.
 - [How to Open a Trading Account in Malaysia](https://mybursanews.com/trading-account-malaysia-en.html): trading vs CDS account, trade settlement, brokerage fees, what to compare before choosing a broker.
