@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <summary class="nav-dropdown-trigger" id="services-trigger" data-en="Our Services &#9662;" data-zh="我们的服务 &#9662;" role="menuitem">我们的服务 &#9662;</summary>
       <div class="nav-dropdown-menu" role="menu">
         <a href="${P('subscription')}" data-en="Subscription Plans" data-zh="订阅计划" role="menuitem">订阅计划</a>
-        <a href="${P('coaching')}" data-en="Coaching" data-zh="课程辅导" role="menuitem">课程辅导</a>
+        <a href="${P('coaching')}" data-en="Stock Courses" data-zh="股票课程" role="menuitem">股票课程</a>
       </div>
     </details>
     <a href="${P('community')}" class="nav-link" data-en="Social Media" data-zh="社交媒体" role="menuitem">社交媒体</a>
@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <a href="${P('broker-promo-codes-malaysia')}" data-en="Promo Codes &amp; Rewards" data-zh="优惠码与奖励">优惠码与奖励</a>
   <div class="mob-service-label" data-en="Our Services" data-zh="我们的服务">我们的服务</div>
   <a href="${P('subscription')}" class="mob-service-link" data-en="Subscription Plans" data-zh="订阅计划">订阅计划</a>
-  <a href="${P('coaching')}" class="mob-service-link" data-en="Coaching" data-zh="课程辅导">课程辅导</a>
+  <a href="${P('coaching')}" class="mob-service-link" data-en="Stock Courses" data-zh="股票课程">股票课程</a>
   <a href="${P('community')}" data-en="Social Media" data-zh="社交媒体">社交媒体</a>
   <a href="${P('about')}" data-en="About" data-zh="关于我们">关于我们</a>
 </div>
@@ -190,7 +190,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <a href="${ROOT}moomoo-sign-up-code-en.html" data-en="Moomoo Promo Code BURSA88" data-zh="Moomoo优惠码BURSA88">Moomoo Promo Code BURSA88</a>
       <a href="${P('webull-sign-up-code')}" data-en="Webull Sign-Up Guide" data-zh="Webull开户教学">Webull Sign-Up Guide</a>
       <a href="${P('rakuten-sign-up-code')}" data-en="Rakuten Trade Referral Code" data-zh="Rakuten Trade推荐码">Rakuten Trade Referral Code</a>
-      <a href="${P('coaching')}" data-en="1-on-1 Coaching" data-zh="一对一辅导">1-on-1 Coaching</a>
+      <a href="${P('coaching')}" data-en="1-on-1 Stock Courses" data-zh="一对一股票课程">1-on-1 Stock Courses</a>
     </div>
     <div class="ft-col">
       <h4 data-en="Company" data-zh="关于">Company</h4>
