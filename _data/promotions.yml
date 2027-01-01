@@ -143,7 +143,7 @@ rakuten_trade:
     - name: Own AAPL From Your First Trade
       status: expired
       evidence: Official campaign URL returns "Page Not Found" (checked 2026-10-04). Webull review table still referenced "Apple shares" for Rakuten; removed.
-    - name: Welcome Offers (Level Up: RM0 brokerage on debut Bursa trade, up to RM30 brokerage rebates; up to RM60 TnG for first US trade above RM500)
+    - name: "Welcome Offers (Level Up: RM0 brokerage on debut Bursa trade, up to RM30 brokerage rebates; up to RM60 TnG for first US trade above RM500)"
       status: active
       detail: First Bursa trade within 30 trading days of activation gets a brokerage rebate; end date not stated
       official_source: https://www.rakutentrade.my/welcome-offers-just-for-you
