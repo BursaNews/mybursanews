@@ -1,0 +1,46 @@
+# Tell Bing (and other IndexNow search engines) which pages changed,
+# right after GitHub Pages finishes deploying a commit to main.
+# ChatGPT search and Microsoft Copilot draw on Bing's index.
+name: IndexNow ping
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 2
+      - name: Send changed pages to IndexNow
+        env:
+          KEY: 47999fce16956c9b6d3be3aceb2c9ff7
+          HOST: mybursanews.com
+        run: |
+          set -euo pipefail
+          files=$(git diff --name-only HEAD~1 HEAD -- '*.html' 'llms.txt' 'sitemap.xml' || true)
+          urls=()
+          for f in $files; do
+            [ -f "$f" ] || continue
+            case "$f" in
+              _*|.github/*|test*|google*.html|404.html) continue ;;
+              index.html) urls+=("https://$HOST/") ;;
+              *) urls+=("https://$HOST/$f") ;;
+            esac
+          done
+          if [ ${#urls[@]} -eq 0 ]; then echo "No page changes to report."; exit 0; fi
+          printf '%s\n' "${urls[@]}" > urls.txt
+          body=$(python3 -c 'import json,os;print(json.dumps({"host":os.environ["HOST"],"key":os.environ["KEY"],"keyLocation":"https://"+os.environ["HOST"]+"/"+os.environ["KEY"]+".txt","urlList":open("urls.txt").read().split()}))')
+          echo "Reporting ${#urls[@]} URL(s):"; cat urls.txt
+          code=$(curl -s -o resp.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" -H 'Content-Type: application/json; charset=utf-8' --data "$body")
+          echo "IndexNow HTTP $code"; cat resp.txt || true
+          case "$code" in 200|202) ;; *) exit 1 ;; esac
