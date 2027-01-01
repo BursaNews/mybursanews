@@ -16,8 +16,8 @@
 # ------------------------------------------------------------------
 
 last_full_audit: 2026-10-04
-last_moomoo_update: 2026-12-01   # standard campaign re-checked, still 9 Oct to 31 Dec 2026; December bonus and RM500k tier added
-last_monthly_refresh: 2026-12-01   # Moomoo, Webull, Rakuten Trade offers and fees, M+Global pricing page
+last_moomoo_update: 2027-01-01   # standard campaign extended to 11 Jan 2027 09:59 MYT; December bonus ended; RM600 waiver cap from 1 Feb 2027
+last_monthly_refresh: 2027-01-01   # Moomoo, Webull, Rakuten Trade offers and fees, M+Global pricing and Kickstart 2027 page
 
 moomoo:
   entity: Moomoo Securities Malaysia Sdn. Bhd. (SC licence eCMSL/A0397/2024)
@@ -26,19 +26,20 @@ moomoo:
     - name: New Customer Promotion (standard Moomoo welcome rewards), Q4 2026
       status: active
       start: 2026-10-09 10:00 MYT
-      end: 2026-12-31 21:59 MYT
+      end: 2027-01-11 09:59 MYT   # extended by Moomoo from 2026-12-31 21:59 MYT (help centre, checked 2027-01-01)
       eligibility: Universal account opened within the campaign period
-      deposit_window: All deposits within 30 days of first deposit, cumulative by 2026-12-31 21:59 MYT
+      deposit_window: All deposits within 30 days of first deposit (help centre FAQ 8 says later deposits within 30 days of a first deposit made in the campaign still count)
       holding_period: 60 days net deposit maintained
       tiers: Same as previous campaign (RM1,000 RM100 coupons; RM3,000 +AAPL RM100; RM10,000 +AAPL RM300; RM40,000 +AAPL RM1,000)
       max_reward: RM1,500
       special_tier: "Net deposit RM500,000 by 2026-12-31 21:59 MYT, held 60 days: + NVIDIA shares worth RM1,500, plus a Nicol David autographed paddle for the first 100 clients (2 Million Downloads Appreciation Special Rewards)"
-      account_opening_perks: 180-day commission-free card; 6% p.a. Cash Plus return valid 30 days (offer ends 2026-12-31)
+      account_opening_perks: 180-day commission-free card; 6% p.a. Cash Plus return valid 30 days (offer ends 2027-01-11)
+      commission_waiver_cap: "Effective 1 Feb 2027, 0 commission subject to separate RM600 commission waiver cap for US and MY stocks respectively (help centre note 4)"
       commission_card_note: Help centre (checked 2026-12-01) says the 180-day commission-free card will be replaced by a 150-day card at a future date to be announced. Pages still say 180 days.
       official_source: https://www.moomoo.com/my/support/topic9_122
-      last_verified: 2026-12-01
+      last_verified: 2027-01-01
     - name: moomoo December Limited-Time Bonus
-      status: active
+      status: expired
       start: 2026-12-01 00:00 MYT
       end: 2026-12-31 23:59 MYT
       eligibility: Never successfully deposited into Moomoo MY before 2026-09-01, or specially invited users; individual accounts only
@@ -81,7 +82,7 @@ moomoo:
     status: requires_manual_verification
     claimed_on_site: Extra Apple shares worth RM50 (first deposit RM1,000) and RM100 (first deposit RM10,000), 60-day hold
     evidence: BursaNews own PDF guide (assets/moomoo-guide-bursa88.pdf). Not found on any public Moomoo page (re-checked help centre 2026-12-01).
-    action: Allen to reconfirm with Moomoo partner manager, including whether it continues in the 9 Oct to 31 Dec 2026 campaign. Pages still show it.
+    action: Allen to reconfirm with Moomoo partner manager, including whether it continues in the extended campaign (to 11 Jan 2027) and the next one. Pages still show it. Re-checked help centre 2027-01-01, still not listed.
   ipo_cds:
     detail: Moomoo help centre says a separate "CDS Account-IPO" is required for Malaysian IPO subscriptions (Accounts > More > CDS Account-IPO); usually processed in under 2 business days. Moomoo pricing lists RM0 IPO application fee.
     official_source: https://www.moomoo.com/my/support/topic9_214
@@ -92,8 +93,16 @@ webull:
   signup_link: https://www.webull.com.my/k/BURSA88
   signup_link_note: Allen confirmed 2026-11-09 that /k/BURSA88 is the tracked link. /k/bursanews replaced site-wide.
   promotions:
-    - name: New user welcome reward (RM300 in NVIDIA shares)
+    - name: New user welcome reward (RM300 in Google / GOOGL shares), "Celebrate the New Year"
       status: active
+      start: 2027-01-01 00:00 MYT
+      end: 2027-03-31 23:59 MYT   # Webull page prints "31/03/2026 23:59", an evident typo (start is 01/01/2027). Confirm with Webull.
+      reward: RM300 worth of Google (GOOGL) shares
+      condition: Cumulative deposit >= RM5,000, maintained 60 days; account opening via the Webull Main App
+      official_source: https://www.webull.com.my/activity
+      last_verified: 2027-01-01
+    - name: New user welcome reward (RM300 in NVIDIA shares)
+      status: expired
       start: 2026-10-31 16:00 MYT
       end: 2026-12-31 23:59 MYT
       reward: RM300 in NVIDIA shares
@@ -120,7 +129,7 @@ webull:
     us: 0 commission, 0 platform fee (headline pricing page, asterisked)
     conflict_resolved: webull-sign-up-code.html FAQ claimed "0% commission on Malaysian stocks for new users". Not supported. Removed.
     official_source: https://www.webull.com.my/pricing
-    last_verified: 2026-12-01
+    last_verified: 2027-01-01
 
 rakuten_trade:
   entity: Rakuten Trade Sdn Bhd
@@ -135,14 +144,14 @@ rakuten_trade:
       status: expired
       evidence: Official campaign URL returns "Page Not Found" (checked 2026-10-04). Webull review table still referenced "Apple shares" for Rakuten; removed.
     - name: Brokerage Waiver on Your 1st Trade
-      status: active
+      status: unverified   # campaign page still says 1 Jun 2021 to 31 Dec 2026 (checked 2027-01-01); welcome-offers page still lists RM0 first Bursa trade with no date
       start: 2021-06-01
       end: 2026-12-31
       detail: RM0 brokerage (automatic rebate) on the first Bursa trade within 30 days of account activation
       official_source: https://www.rakutentrade.my/b/campaigns/brokerage-waiver-on-your-1st-trade
-      last_verified: 2026-12-01
+      last_verified: 2027-01-01
     - name: Welcome 1,000 RT Points (November Just Got Better)
-      status: active
+      status: expired
       end: 2026-12-31   # complete Cash Upfront account activation by this date
       detail: 1,000 RT Points worth RM10 in brokerage rebates on activating a Cash Upfront account; points expire one month after crediting. Referral sign-ups "may be eligible for both rewards".
       official_source: https://www.rakutentrade.my/november-just-got-better
@@ -171,7 +180,7 @@ rakuten_trade:
     stamp_duty: RM1 per RM1,000 contract value, max RM1,000 (shares); max RM200 for rights, warrants, REITs
     clearing_fee: 0.03%, max RM1,000 per contract (Bursa)
     official_source: https://www.rakutentrade.my/fees
-    last_verified: 2026-12-01
+    last_verified: 2027-01-01
 
 mplus_global:
   entity: Malacca Securities Sdn Bhd (SC licence eCMSL/A0004/2007), Participating Organisation of Bursa Malaysia
@@ -179,8 +188,17 @@ mplus_global:
   relationship: BursaNews may receive a fee or commission on sign-ups via our link or code
   bursanews_code: BSA88   # key in at sign-up; RM20 Touch 'n Go reload PIN, no deposit or other condition, sent by M+ on WhatsApp
   promotions:
+    - name: M+Global Kickstart 2027
+      status: active
+      start: 2027-01-01
+      end: 2027-02-28
+      reward: RM100 cash reward
+      condition: New users who never opened an account before 2027-01-01; first deposit >= RM1,000 between 1 Jan and 28 Feb 2027; hold 30 consecutive days; first 1,000 new users every month
+      stacking_with_BSA88: Not stated
+      official_source: https://mplusonline.com/campaigns/kickstart
+      last_verified: 2027-01-01
     - name: M+Global December Rewards
-      status: scheduled
+      status: expired
       start: 2026-12-01
       end: 2026-12-31
       tiers:
@@ -214,7 +232,7 @@ mplus_global:
     margin_interest_us_hk: 8% p.a.
     not_published: FX conversion, platform, custody, deposit/withdrawal fees (ask M+Global)
     official_source: https://mplusonline.com/pricing
-    last_verified: 2026-12-01
+    last_verified: 2027-01-01
 
 bursanews_own_products:
   coaching_early_bird:
