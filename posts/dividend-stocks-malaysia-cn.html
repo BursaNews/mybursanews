@@ -69,6 +69,56 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "股息率怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "每股股息（DPS）除以你的买入价，再乘以100%。例如以RM2买入，公司每年派RM0.10，股息率就是5%。"}}, {"@type": "Question", "name": "什么是除息日？", "acceptedAnswer": {"@type": "Answer", "text": "在除息日当天或之后买入的股票，拿不到这次的股息。要拿股息，必须在除息日之前持有该股票。"}}, {"@type": "Question", "name": "马来西亚股息需要报税吗？", "acceptedAnswer": {"@type": "Answer", "text": "只有一年从马来西亚公司拿到的股息超过RM100,000才需要。从2025课税年开始，个人为超过RM100,000的股息部分缴2%股息税，在自己的BE报税表申报。EPF、ASNB、单位信托派息和海外股息不算在内。"}}, {"@type": "Question", "name": "股息率越高越好吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。股息率超过8至10%，有时是股价大跌造成的，反映市场担心公司未来盈利。更要看股息能不能持续。"}}, {"@type": "Question", "name": "怎样开始建立股息组合？", "acceptedAnswer": {"@type": "Answer", "text": "分散持有多间不同行业、派息纪录良好的公司。可以先列出5至10间你认识、业务稳定、有派息历史的公司。"}}]}</script>
 </head>
 <body>
+<!-- BN-NAV: baked from shared.js so crawlers and AI assistants can read the links -->
+<nav id="main-nav" role="navigation" aria-label="Main navigation">
+  <a href="/" class="nav-logo" aria-label="BursaNews Home">
+    <img src="../assets/images/logo-cn.png" class="logo-zh" alt="马股报报看 BursaNews Logo" height="44" loading="eager">
+    <img src="../assets/images/logo-en.png" class="logo-en" alt="BursaNews Malaysia Bursa Investing Logo" height="44" loading="eager" style="display:none;">
+  </a>
+  <div class="nav-links" role="menubar">
+    <a href="/" class="nav-link" data-en="Home" data-zh="首页" role="menuitem">首页</a>
+    <a href="../starterkit-cn.html" class="nav-link nav-highlight" data-en="🎁 Starter Kit" data-zh="🎁 免费入门包" role="menuitem">🎁 免费入门包</a>
+    <a href="../resources-cn.html" class="nav-link" data-en="Investing Guide" data-zh="投资指南" role="menuitem">投资指南</a>
+    <a href="../affiliates-cn.html" class="nav-link" data-en="Compare Brokers" data-zh="券商比较" role="menuitem">券商比较</a>
+    <a href="../broker-promo-codes-malaysia-cn.html" class="nav-link" data-en="Promo Codes &amp; Rewards" data-zh="优惠码与奖励" role="menuitem">优惠码与奖励</a>
+    <details class="nav-dropdown" id="services-dropdown">
+      <summary class="nav-dropdown-trigger" id="services-trigger" data-en="Our Services ▾" data-zh="我们的服务 ▾" role="menuitem">我们的服务 ▾</summary>
+      <div class="nav-dropdown-menu" role="menu">
+        <a href="../subscription-cn.html" data-en="Subscription Plans" data-zh="订阅计划" role="menuitem">订阅计划</a>
+        <a href="../coaching-cn.html" data-en="Stock Courses" data-zh="股票课程" role="menuitem">股票课程</a>
+      </div>
+    </details>
+    <a href="../community-cn.html" class="nav-link" data-en="Social Media" data-zh="社交媒体" role="menuitem">社交媒体</a>
+    <a href="../about-cn.html" class="nav-link" data-en="About" data-zh="关于我们" role="menuitem">关于我们</a>
+  </div>
+  <div class="nav-actions" style="display:flex;flex-direction:row;align-items:center;gap:8px;flex-shrink:0;">
+    <div class="lang-toggle" role="group" aria-label="Language selector" style="display:inline-flex;flex-direction:row;align-items:center;background:rgba(0,0,0,.06);border-radius:26px;padding:3px;gap:2px;white-space:nowrap;flex-shrink:0;">
+      <span class="lang-btn" data-lang="en" onclick="switchLang('en')" role="button" tabindex="0" style="font-size:14px;font-weight:700;padding:6px 16px;border-radius:22px;cursor:pointer;line-height:1;display:inline-block;">EN</span>
+      <span class="lang-btn active" data-lang="zh" onclick="switchLang('zh')" role="button" tabindex="0" style="font-size:14px;font-weight:700;padding:6px 16px;border-radius:22px;cursor:pointer;line-height:1;display:inline-block;">中文</span>
+    </div>
+    <button class="nav-mob-toggle" onclick="toggleMob()" aria-label="Open menu" aria-expanded="false" style="width:42px;height:42px;border:1.5px solid var(--navy,#0a1628);border-radius:9px;background:#fff;cursor:pointer;display:none;align-items:center;justify-content:center;flex-shrink:0;padding:0;">
+      <div style="display:flex;flex-direction:column;gap:4.5px;align-items:center;pointer-events:none;">
+        <span style="display:block;width:20px;height:2px;background:var(--navy,#0a1628);border-radius:2px;"></span>
+        <span style="display:block;width:20px;height:2px;background:var(--navy,#0a1628);border-radius:2px;"></span>
+        <span style="display:block;width:20px;height:2px;background:var(--navy,#0a1628);border-radius:2px;"></span>
+      </div>
+    </button>
+  </div>
+</nav>
+<div class="mob" id="mob-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="/" data-en="Home" data-zh="首页">首页</a>
+  <a href="../starterkit-cn.html" data-en="🎁 Free Starter Kit" data-zh="🎁 免费入门包" style="color:#16a34a!important;font-weight:700;background:#f0fdf4;">🎁 免费入门包</a>
+  <a href="../resources-cn.html" data-en="Investing Guide" data-zh="投资指南">投资指南</a>
+  <a href="../affiliates-cn.html" data-en="Compare Brokers" data-zh="券商比较">券商比较</a>
+  <a href="../broker-promo-codes-malaysia-cn.html" data-en="Promo Codes &amp; Rewards" data-zh="优惠码与奖励">优惠码与奖励</a>
+  <div class="mob-service-label" data-en="Our Services" data-zh="我们的服务">我们的服务</div>
+  <a href="../subscription-cn.html" class="mob-service-link" data-en="Subscription Plans" data-zh="订阅计划">订阅计划</a>
+  <a href="../coaching-cn.html" class="mob-service-link" data-en="Stock Courses" data-zh="股票课程">股票课程</a>
+  <a href="../community-cn.html" data-en="Social Media" data-zh="社交媒体">社交媒体</a>
+  <a href="../about-cn.html" data-en="About" data-zh="关于我们">关于我们</a>
+</div>
+<!-- /BN-NAV -->
+
 <script src="../shared.js"></script>
 <main>
 
@@ -185,5 +235,57 @@
 </div>
 
 </main>
+
+<!-- BN-FOOTER: baked from shared.js -->
+<footer id="site-footer">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <img class="ft-logo-img" src="../assets/images/logo-cn.png" alt="BursaNews" style="height:52px;width:52px;border-radius:12px;object-fit:cover;margin-bottom:.75rem;">
+      <p data-en="Real talk about real money. Built by ex-investment banking professionals with 10+ years experience advising 50+ listed companies." data-zh="认真聊钱这件事。由前投资银行顾问打造，拥有逾10年资本市场经验，曾为50+家上市公司提供顾问服务。">认真聊钱这件事。由前投资银行顾问打造，拥有逾10年资本市场经验，曾为50+家上市公司提供顾问服务。</p>
+      <div class="socials">
+        <a href="https://youtube.com/@bursa-news?si=e3_hLvL3iAulMiA9" target="_blank" rel="noopener" title="YouTube">▶</a>
+        <a href="https://www.facebook.com/share/1CsRJJJLku/" target="_blank" rel="noopener" title="Facebook">f</a>
+        <a href="https://www.instagram.com/bursa_news_" target="_blank" rel="noopener" title="Instagram">ig</a>
+        <a href="https://www.tiktok.com/@bursa_news_" target="_blank" rel="noopener" title="TikTok">tt</a>
+        <a href="https://xhslink.com/m/8TsW6O4Y3u" target="_blank" rel="noopener" title="小红书">红</a>
+        <a href="https://www.linkedin.com/in/bursanews/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4 data-en="Learn" data-zh="学习">学习</h4>
+      <a href="../posts/moomoo-review-malaysia-cn.html" data-en="Moomoo Malaysia Review" data-zh="Moomoo完整评测">Moomoo完整评测</a>
+      <a href="../posts/webull-review-malaysia-cn.html" data-en="Webull Malaysia Review" data-zh="Webull完整评测">Webull完整评测</a>
+      <a href="../posts/mplus-global-review-malaysia-cn.html" data-en="M+Global Malaysia Review" data-zh="M+Global完整评测">M+Global完整评测</a>
+      <a href="../posts/how-to-start-investing-malaysia-cn.html" data-en="How to Start Investing" data-zh="如何开始投资">如何开始投资</a>
+      <a href="../posts/cds-account-malaysia-cn.html" data-en="How to Open a CDS Account" data-zh="CDS账户开户指南">CDS账户开户指南</a>
+      <a href="../trading-account-malaysia-en.html" data-en="How to Open a Trading Account" data-zh="交易账户开户指南">交易账户开户指南</a>
+      <a href="../ipo-pink-form-malaysia-cn.html" data-en="IPO Pink Form Guide" data-zh="IPO粉红表格指南">IPO粉红表格指南</a>
+      <a href="../posts/rights-issue-explained-cn.html" data-en="Rights Issue Explained" data-zh="附加股详解">附加股详解</a>
+    </div>
+    <div class="ft-col">
+      <h4 data-en="Services" data-zh="服务">服务</h4>
+      <a href="../subscription-cn.html" data-en="Daily Reports (订阅)" data-zh="每日报告（订阅）">每日报告（订阅）</a>
+      <a href="../affiliates-cn.html" data-en="Compare Stock Brokers" data-zh="券商比较">券商比较</a>
+      <a href="../brokerage-fee-calculator-malaysia-cn.html" data-en="Moomoo vs Webull vs Rakuten Fees" data-zh="券商手续费比较＋计算器">券商手续费比较＋计算器</a>
+      <a href="../broker-promo-codes-malaysia-cn.html" data-en="Broker Promo Codes" data-zh="券商优惠码">券商优惠码</a>
+      <a href="../moomoo-sign-up-code-en.html" data-en="Moomoo Promo Code BURSA88" data-zh="Moomoo优惠码BURSA88">Moomoo优惠码BURSA88</a>
+      <a href="../webull-sign-up-code-cn.html" data-en="Webull Sign-Up Guide" data-zh="Webull开户教学">Webull开户教学</a>
+      <a href="../rakuten-sign-up-code-cn.html" data-en="Rakuten Trade Referral Code" data-zh="Rakuten Trade推荐码">Rakuten Trade推荐码</a>
+      <a href="../coaching-cn.html" data-en="1-on-1 Stock Courses" data-zh="一对一股票课程">一对一股票课程</a>
+    </div>
+    <div class="ft-col">
+      <h4 data-en="Company" data-zh="关于">关于</h4>
+      <a href="../about-cn.html" data-en="About Us" data-zh="关于我们">关于我们</a>
+      <a href="../social-cn.html" data-en="Social Media" data-zh="社交媒体">社交媒体</a>
+      <a href="../about-cn.html#disclaimer" data-en="Disclaimer" data-zh="免责声明">免责声明</a>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p data-en="© 2027 BursaNews | 马股报报看. All rights reserved." data-zh="© 2027 马股报报看 | BursaNews. 版权所有。">© 2027 马股报报看 | BursaNews. 版权所有。</p>
+    <p>mybursanews.com</p>
+  </div>
+  <p class="ft-disc" data-en="BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice. Trading involves risk. This site contains affiliate, referral and partner links (Moomoo, Webull, Rakuten Trade, M+Global). We may earn a commission or fee if you sign up via our links or codes, at no extra cost to you." data-zh="马股报报看不是持牌财务顾问。所有内容仅供教育参考，不构成投资建议。投资涉及风险。本站含联盟、推荐及合作链接（Moomoo、Webull、Rakuten Trade、M+Global），若您通过我们的链接或优惠码注册，我们可能获得佣金或费用，对您无额外费用。">马股报报看不是持牌财务顾问。所有内容仅供教育参考，不构成投资建议。投资涉及风险。本站含联盟、推荐及合作链接（Moomoo、Webull、Rakuten Trade、M+Global），若您通过我们的链接或优惠码注册，我们可能获得佣金或费用，对您无额外费用。</p>
+</footer>
+<!-- /BN-FOOTER -->
 </body>
 </html>
