@@ -105,7 +105,9 @@ document.addEventListener('DOMContentLoaded', function() {
   const HOME = PAGE_LANG === 'zh' ? '/' : '/index-en.html';
   const CDS = PAGE_LANG === 'zh' ? ROOT + 'posts/cds-account-malaysia-cn.html' : ROOT + 'cds-account-malaysia-en.html';
 
-  document.body.insertAdjacentHTML('afterbegin', `
+  // Nav and footer are baked into each page's HTML (so crawlers and AI assistants see the links).
+  // Only inject them on a page that does not have them yet.
+  if (!document.getElementById('main-nav')) document.body.insertAdjacentHTML('afterbegin', `
 <nav id="main-nav" role="navigation" aria-label="Main navigation">
   <a href="${HOME}" class="nav-logo" aria-label="BursaNews Home">
     <img src="${ROOT}assets/images/logo-cn.png" class="logo-zh" alt="马股报报看 BursaNews Logo" height="44" loading="eager">
@@ -155,8 +157,8 @@ document.addEventListener('DOMContentLoaded', function() {
 </div>
 `);
 
-document.body.insertAdjacentHTML('beforeend', `
-<footer>
+if (!document.getElementById('site-footer')) document.body.insertAdjacentHTML('beforeend', `
+<footer id="site-footer">
   <div class="ft-grid">
     <div class="ft-brand">
       <img class="ft-logo-img" src="${ROOT}assets/images/logo-en.png" alt="BursaNews"
@@ -201,11 +203,13 @@ document.body.insertAdjacentHTML('beforeend', `
     </div>
   </div>
   <div class="ft-bottom">
-    <p data-en="© 2026 BursaNews | 马股报报看. All rights reserved." data-zh="© 2026 马股报报看 | BursaNews. 版权所有。">© 2026 BursaNews | 马股报报看. All rights reserved.</p>
+    <p data-en="© 2027 BursaNews | 马股报报看. All rights reserved." data-zh="© 2027 马股报报看 | BursaNews. 版权所有。">© 2027 BursaNews | 马股报报看. All rights reserved.</p>
     <p>mybursanews.com</p>
   </div>
   <p class="ft-disc" data-en="BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice. Trading involves risk. This site contains affiliate, referral and partner links (Moomoo, Webull, Rakuten Trade, M+Global). We may earn a commission or fee if you sign up via our links or codes, at no extra cost to you." data-zh="马股报报看不是持牌财务顾问。所有内容仅供教育参考，不构成投资建议。投资涉及风险。本站含联盟、推荐及合作链接（Moomoo、Webull、Rakuten Trade、M+Global），若您通过我们的链接或优惠码注册，我们可能获得佣金或费用，对您无额外费用。">BursaNews is not a licensed financial advisor. All content is for educational purposes only and does not constitute investment advice.</p>
-</footer>
+</footer>`);
+
+document.body.insertAdjacentHTML('beforeend', `
 <div class="wa-float">
   <div class="wa-tip" data-en="Chat on WhatsApp" data-zh="WhatsApp 联系">Chat on WhatsApp</div>
   <button class="wa-btn" onclick="openWA()" aria-label="WhatsApp">
