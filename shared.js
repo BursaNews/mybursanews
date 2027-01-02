@@ -168,6 +168,7 @@ document.body.insertAdjacentHTML('beforeend', `
         <a href="https://www.instagram.com/bursa_news_" target="_blank" rel="noopener" title="Instagram">ig</a>
         <a href="https://www.tiktok.com/@bursa_news_" target="_blank" rel="noopener" title="TikTok">tt</a>
         <a href="https://xhslink.com/m/8TsW6O4Y3u" target="_blank" rel="noopener" title="小红书">红</a>
+        <a href="https://www.linkedin.com/in/bursanews/" target="_blank" rel="noopener" title="LinkedIn">in</a>
       </div>
     </div>
     <div class="ft-col">
